@@ -1,0 +1,20 @@
+p {
+    color:rgb(103, 191, 184);
+}
+div {
+    background-color: rgb(180, 230, 220);
+    width: auto;
+    height: auto;
+    margin: 10px;
+    padding: 10px;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+
+img {
+
+    width: 450px;
+    height: 450px;
+    margin: 10px;
+}
